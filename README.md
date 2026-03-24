@@ -1,7 +1,7 @@
 # Olá! Eu sou o Lucas 👋
 
 💻 Estudante de Desenvolvimento de Sistemas  
-📚 Aprendendo programação e tecnologia  
+📚 Programação e tecnologia  
 🚀 Interesses: Python, HTML e CSS  
 
 ## Tecnologias em andamento
