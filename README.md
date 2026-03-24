@@ -4,7 +4,7 @@
 📚 Aprendendo programação e tecnologia  
 🚀 Interesses: Python, HTML e CSS  
 
-## Tecnologias que estou aprendendo
+## Tecnologias em andamento
 🐍 Python  
 🌐 HTML  
 🎨 CSS  
